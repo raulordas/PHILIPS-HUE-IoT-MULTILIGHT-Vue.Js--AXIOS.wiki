@@ -10,6 +10,8 @@ La aplicación permite las siguientes operaciones:
 * Permite activar un modo emergencia, mediante el cual la luz parpadea cada 500ms.
 * Permite cambiar la intensidad de cada luz desde 0% hasta 100%. (Siempre que la luz sea dimerizable. En caso contrario, desactiva la opción).
 
+![](https://user-images.githubusercontent.com/35290259/43328631-cd1ae3ea-91be-11e8-925d-ee143f3e79c3.PNG)
+
 ### La aplicación sirve como guía inicial para entender el potencial del API de Philips Hue y la comunicación vía REST con información JSON.
 
 
